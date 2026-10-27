@@ -1,0 +1,44 @@
+[
+  {
+    "name": "Oracle SQL Preflight",
+    "kind": "Developer tool",
+    "language": "Python",
+    "description": "An offline-first preflight layer for Oracle SQL: analyze first, simulate second, execute last. It parses statements with SQLGlot and never runs or sends SQL anywhere.",
+    "url": "https://github.com/kraiosis/Oracle-SQL-Preflight"
+  },
+  {
+    "name": "vChronos",
+    "kind": "Desktop app",
+    "language": "Python",
+    "description": "An automation scheduler for vMix live-streaming software, built with Python and the Flet GUI framework.",
+    "url": "https://github.com/kraiosis/vChronos"
+  },
+  {
+    "name": "PsyOps",
+    "kind": "Ops toolkit",
+    "language": "Python",
+    "description": "Python Systems and Ops Tools: a set of utilities for server and terminal administration.",
+    "url": "https://github.com/kraiosis/psyops"
+  },
+  {
+    "name": "WordPress Icecast Radio Player",
+    "kind": "WordPress plugin",
+    "language": "PHP",
+    "description": "A sticky bottom radio player with live Icecast metadata and session-based closing.",
+    "url": "https://github.com/kraiosis/Wordpress-IceCast-Radio-Player"
+  },
+  {
+    "name": "RESTful API Client",
+    "kind": "Web tool",
+    "language": "HTML / JavaScript",
+    "description": "A browser client for exploring and testing local or remote REST APIs, with parameters and custom headers.",
+    "url": "https://github.com/kraiosis/RESTful-API-Client"
+  },
+  {
+    "name": "RESTful API Server",
+    "kind": "Starter kit",
+    "language": "PHP",
+    "description": "A lightweight JSON API server built on the PHP Slim Framework.",
+    "url": "https://github.com/kraiosis/RESTful-API-Server"
+  }
+]

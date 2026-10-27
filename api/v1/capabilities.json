@@ -1,0 +1,26 @@
+[
+  {
+    "title": "IT automation",
+    "text": "PowerShell and Python that turn repetitive operational steps into scheduled, logged, repeatable jobs."
+  },
+  {
+    "title": "Systems administration",
+    "text": "Windows and Linux servers, virtualization, health monitoring and incident resolution."
+  },
+  {
+    "title": "Web, mobile & API development",
+    "text": "Fast, responsive sites, iOS and Android apps, and JSON APIs, from requirements to store release."
+  },
+  {
+    "title": "Workflow digitization",
+    "text": "Paper and email processes rebuilt as digital forms and tracked workflows."
+  },
+  {
+    "title": "UX/UI & brand design",
+    "text": "Interfaces, brand identities and campaign assets designed around the user."
+  },
+  {
+    "title": "Technical documentation",
+    "text": "Runbooks and procedures that let a team repeat the fix without the author."
+  }
+]

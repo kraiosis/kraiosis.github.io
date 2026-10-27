@@ -1,0 +1,61 @@
+[
+  {
+    "role": "Analyst I, Software Engineering",
+    "company": "CSC / DXC",
+    "location": "Isabela, Puerto Rico",
+    "start": "2023-12",
+    "end": null,
+    "period": "Dec 2023 - Present",
+    "points": [
+      "Support and process data for end-user applications in an enterprise environment.",
+      "Administer Windows systems and servers for day-to-day operational reliability.",
+      "Resolve server incidents and service tickets; monitor system health, optimize and troubleshoot.",
+      "Automate recurring processes and run manual operational procedures to keep service delivery on track."
+    ],
+    "tags": [
+      "Windows Server",
+      "PowerShell",
+      "Python",
+      "Monitoring",
+      "Incident management"
+    ]
+  },
+  {
+    "role": "IT Support Specialist",
+    "company": "Skytec, Inc.",
+    "location": "Cataño, Puerto Rico",
+    "start": "2019-12",
+    "end": "2023-05",
+    "period": "Dec 2019 - May 2023",
+    "points": [
+      "Automated and digitized internal forms and workflows for internal and external requests, cutting errors and raising productivity.",
+      "Built support tools and documented procedures that streamlined service operations and improved customer satisfaction.",
+      "Reported improvements of up to 90% in service and support."
+    ],
+    "tags": [
+      "Workflow automation",
+      "Support tooling",
+      "Documentation"
+    ]
+  },
+  {
+    "role": "Senior Digital Developer",
+    "company": "Havas Puerto Rico",
+    "location": "Guaynabo, Puerto Rico",
+    "start": "2014-06",
+    "end": "2019-10",
+    "period": "Jun 2014 - Oct 2019",
+    "points": [
+      "Gathered and translated client requirements into project designs and implementation plans.",
+      "Raised website SEO scores from 0 to 9 on a 10-point scale.",
+      "Rebuilt sites for mobile responsiveness as mobile traffic reached 80%.",
+      "Evaluated technologies, software packages and hardware for web projects."
+    ],
+    "tags": [
+      "Web development",
+      "SEO",
+      "Responsive UX",
+      "Requirements"
+    ]
+  }
+]

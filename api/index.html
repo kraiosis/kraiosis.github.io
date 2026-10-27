@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Portfolio API | Federico Guzmán</title>
+  <meta name="description" content="Federico Guzmán's portfolio as a public JSON API and a PowerShell console app.">
+  <meta name="theme-color" content="#012456">
+  <link rel="icon" href="../favicon.ico" sizes="any">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,300;12..96,600;12..96,700;12..96,800&family=IBM+Plex+Mono:wght@400;500&family=IBM+Plex+Sans:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="../assets/css/site.css">
+  <script>try { var t = localStorage.getItem('fg-theme'); if (t) document.documentElement.setAttribute('data-theme', t); } catch (e) {}</script>
+  <style>
+    .ref { padding: 40px 0 72px; }
+    .ref h1 { font-size: var(--step-4); font-weight: 800; letter-spacing: -.035em; line-height: .95; }
+    .ref .lede { margin: 18px 0 30px; color: var(--muted); }
+    .ref h2 { font-size: var(--step-2); margin: 48px 0 14px; }
+    .ref .shell { margin: 12px 0; }
+    .ref .shell-body { white-space: pre; }
+    table { width: 100%; border-collapse: collapse; font-size: 15px; }
+    th, td { text-align: left; padding: 12px 10px 12px 0; border-bottom: 1px solid var(--line); vertical-align: top; }
+    th { font-weight: 600; color: var(--muted); font-size: 13px; }
+    td code { font-family: var(--mono); font-size: 13.5px; word-break: break-all; }
+    .tbl { overflow-x: auto; }
+    .ref ul { padding-left: 1.1em; }
+    .ref li { margin: 6px 0; }
+    .toc { display: flex; flex-wrap: wrap; gap: 8px 18px; margin: 34px 0 0; font-size: 15px; }
+    .copy.dark { color: var(--ink); border-color: var(--line); white-space: nowrap; }
+  </style>
+</head>
+<body>
+  <header class="top">
+    <div class="wrap">
+      <a class="mark" href="../"><img src="../assets/img/fg.png" alt="" width="34" height="27"><span>Federico Guzmán</span></a>
+      <div class="tools"><a class="btn ghost" href="../?mode=console">Open console</a></div>
+    </div>
+  </header>
+  <main class="ref">
+    <div class="wrap">
+      <h1>Portfolio API</h1>
+      <p class="lede">My portfolio is also a read-only API: static JSON served by GitHub Pages, plus a PowerShell console app. No key, nothing to install.</p>
+      <div class="cmd" style="max-width:560px"><code><span class="ps">PS&gt;</span> <span class="c">irm</span> fedeguzman.com/cli.ps1 | <span class="c">iex</span></code><button class="copy" type="button" data-copy="irm fedeguzman.com/cli.ps1 | iex">Copy</button></div>
+      <p style="margin-top:12px;color:var(--muted)">Want to read it before running it? <a href="../cli.ps1">View cli.ps1</a>. It only downloads <span class="inline-code">portfolio.json</span> and prints it.</p>
+
+      <nav class="toc" aria-label="On this page"><a href="#how">How to use it</a><a href="#endpoints">Endpoints</a><a href="#fields">Data shape</a></nav>
+
+      <h2 id="how">How to use it</h2>
+      <div id="guide"><p class="loading">Loading the guide…</p></div>
+
+      <h2 id="endpoints">Endpoints</h2>
+      <p>Base URL <span class="inline-code">https://fedeguzman.com/api/v1</span>. Every response is <span class="inline-code">application/json</span> in UTF-8, and only <span class="inline-code">GET</span> is supported.</p>
+      <div class="tbl"><table class="cmd-table">
+        <thead><tr><th>Endpoint</th><th>Returns</th><th></th></tr></thead>
+        <tbody id="endpoints-body">
+          <tr><td><code>/index.json</code></td><td>The list of endpoints</td><td></td></tr>
+          <tr><td><code>/portfolio.json</code></td><td>Everything in one document</td><td></td></tr>
+        </tbody>
+      </table></div>
+
+      <h2 id="fields">Data shape</h2>
+      <p><span class="inline-code">portfolio.json</span> is one object. Each top-level key is also its own endpoint with the same content.</p>
+      <div class="tbl"><table class="cmd-table"><thead><tr><th>Key</th><th>Type</th><th>Fields</th></tr></thead><tbody id="fields-body"></tbody></table></div>
+    </div>
+  </main>
+  <script src="../assets/js/guide.js"></script>
+  <script>
+    (function () {
+      var esc = function (s) { return String(s).replace(/[&<>"]/g, function (c) { return { '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]; }); };
+      fetch('v1/portfolio.json').then(function (r) { return r.json(); }).then(function (d) {
+        document.getElementById('guide').innerHTML = FGGuide.render(d.help, {});
+        document.getElementById('fields-body').innerHTML = Object.keys(d).filter(function (k) { return k !== 'meta'; }).map(function (k) {
+          var v = d[k], first = Array.isArray(v) ? v[0] : v, type = Array.isArray(v) ? 'array (' + v.length + ')' : 'object';
+          var fields = first && typeof first === 'object' ? Object.keys(first).join(', ') : '';
+          return '<tr><td><code>' + esc(k) + '</code></td><td>' + type + '</td><td><code style="white-space:normal">' + esc(fields) + '</code></td></tr>';
+        }).join('');
+      }).catch(function () { document.getElementById('guide').innerHTML = '<p>The guide did not load. Read <a href="v1/help.json">help.json</a> directly.</p>'; });
+      fetch('v1/index.json').then(function (r) { return r.json(); }).then(function (ix) {
+        document.getElementById('endpoints-body').innerHTML = ix.endpoints.map(function (e) {
+          var path = e.url.replace('https://fedeguzman.com/api/v1', '');
+          return '<tr><td><code><a href="v1' + esc(path) + '">' + esc(path) + '</a></code></td><td>' + esc(e.description) + '</td>' +
+            '<td><button class="copy dark" type="button" data-copy="irm ' + esc(e.url) + '">Copy irm</button></td></tr>';
+        }).join('');
+      }).catch(function () {});
+      document.addEventListener('click', function (e) {
+        var b = e.target.closest('[data-copy]'); if (!b) return;
+        var label = b.textContent;
+        (navigator.clipboard ? navigator.clipboard.writeText(b.dataset.copy) : Promise.reject()).catch(function () {}).then(function () {
+          b.textContent = 'Copied'; b.classList.add('done'); setTimeout(function () { b.textContent = label; b.classList.remove('done'); }, 1600);
+        });
+      });
+    })();
+  </script>
+</body>
+</html>

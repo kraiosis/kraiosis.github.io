@@ -1,0 +1,50 @@
+{
+  "name": "Federico Isaías Guzmán Hernández",
+  "shortName": "Federico Guzmán",
+  "handle": "kraiosis",
+  "headline": "Software engineering, systems administration and IT automation",
+  "roles": [
+    "Systems administrator",
+    "Automation engineer",
+    "Web & API developer",
+    "UX/UI designer"
+  ],
+  "location": "Arecibo, Puerto Rico",
+  "availability": "Open to full-time roles and contract projects",
+  "summary": "I keep enterprise Windows servers and applications healthy by day, and I build the tools that make that work faster. My background runs from agency web development and UX design to IT support and enterprise systems administration, so I can take a problem from the user's first complaint to a scripted, documented fix. I hold a BBA in Computer Systems, which keeps the business outcome in view on every project.",
+  "highlights": [
+    {
+      "value": "10+",
+      "label": "years building for the web, IT and enterprise systems"
+    },
+    {
+      "value": "90%",
+      "label": "improvement reported in service and support after automating forms and workflows"
+    },
+    {
+      "value": "0 to 9",
+      "label": "SEO score lift on a 10-point scale for agency client sites"
+    },
+    {
+      "value": "3.93",
+      "label": "GPA, BBA in Computer Systems"
+    }
+  ],
+  "ventures": [
+    {
+      "name": "Weblantropia",
+      "url": "https://github.com/weblantropia",
+      "note": "Founder. Open-source web and API tooling."
+    },
+    {
+      "name": "Restclamp",
+      "url": "https://github.com/restclamp",
+      "note": "Founder."
+    },
+    {
+      "name": "Restapify",
+      "url": "https://github.com/restapify",
+      "note": "Founder."
+    }
+  ]
+}

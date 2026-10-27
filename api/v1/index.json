@@ -1,0 +1,80 @@
+{
+  "name": "Federico Guzmán",
+  "apiVersion": "1.1.0",
+  "updated": "2026-10-26",
+  "console": "irm https://fedeguzman.com/cli.ps1 | iex",
+  "docs": "https://fedeguzman.com/api/",
+  "usage": "irm https://fedeguzman.com/api/v1/<name>.json",
+  "endpoints": [
+    {
+      "name": "portfolio",
+      "url": "https://fedeguzman.com/api/v1/portfolio.json",
+      "description": "Everything in one document"
+    },
+    {
+      "name": "profile",
+      "url": "https://fedeguzman.com/api/v1/profile.json",
+      "description": "Name, headline, summary, highlights and ventures"
+    },
+    {
+      "name": "experience",
+      "url": "https://fedeguzman.com/api/v1/experience.json",
+      "description": "Work history, newest first"
+    },
+    {
+      "name": "skills",
+      "url": "https://fedeguzman.com/api/v1/skills.json",
+      "description": "Technical skills grouped by area"
+    },
+    {
+      "name": "capabilities",
+      "url": "https://fedeguzman.com/api/v1/capabilities.json",
+      "description": "What I can do for a team or client"
+    },
+    {
+      "name": "projects",
+      "url": "https://fedeguzman.com/api/v1/projects.json",
+      "description": "Open-source projects on GitHub"
+    },
+    {
+      "name": "clientWork",
+      "url": "https://fedeguzman.com/api/v1/clientWork.json",
+      "description": "Websites and mobile apps I built"
+    },
+    {
+      "name": "design",
+      "url": "https://fedeguzman.com/api/v1/design.json",
+      "description": "Design work on Behance"
+    },
+    {
+      "name": "education",
+      "url": "https://fedeguzman.com/api/v1/education.json",
+      "description": "Degrees"
+    },
+    {
+      "name": "certifications",
+      "url": "https://fedeguzman.com/api/v1/certifications.json",
+      "description": "Professional certifications"
+    },
+    {
+      "name": "goals",
+      "url": "https://fedeguzman.com/api/v1/goals.json",
+      "description": "What I'm looking for and growing into"
+    },
+    {
+      "name": "writing",
+      "url": "https://fedeguzman.com/api/v1/writing.json",
+      "description": "Newsletter"
+    },
+    {
+      "name": "contact",
+      "url": "https://fedeguzman.com/api/v1/contact.json",
+      "description": "How to reach me"
+    },
+    {
+      "name": "help",
+      "url": "https://fedeguzman.com/api/v1/help.json",
+      "description": "How to use this API, step by step"
+    }
+  ]
+}

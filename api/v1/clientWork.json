@@ -1,0 +1,103 @@
+[
+  {
+    "name": "Linieros 360",
+    "kind": "Mobile app, iOS and Android",
+    "featured": true,
+    "description": "The official app of Multimedios Linieros: 24/7 live local TV, Linieros 94.5 FM radio and linieros.com news in one place, with picture-in-picture so viewers can keep watching while they read. Published on the App Store under my developer account.",
+    "url": "https://apps.apple.com/us/app/linieros-360/id6760047341",
+    "links": [
+      {
+        "label": "App Store",
+        "url": "https://apps.apple.com/us/app/linieros-360/id6760047341"
+      },
+      {
+        "label": "Google Play",
+        "url": "https://play.google.com/store/apps/details?id=com.linieros.linieros360app&hl=es_419"
+      }
+    ],
+    "tags": [
+      "iOS",
+      "Android",
+      "Live video",
+      "Streaming audio"
+    ]
+  },
+  {
+    "name": "Linieros.com",
+    "kind": "News portal",
+    "featured": true,
+    "description": "Multimedia news portal for a media group in Dajabón, Dominican Republic: regional, national and international sections, video segments, live TV and radio, a DOP/USD converter and weekly fuel prices.",
+    "url": "https://linieros.com",
+    "tags": [
+      "WordPress",
+      "Custom theme",
+      "Live streams"
+    ]
+  },
+  {
+    "name": "Linieros 94.5 FM web player",
+    "kind": "Radio streaming",
+    "featured": true,
+    "description": "Responsive web radio player with now-playing artist and song, cover art and play history.",
+    "url": "https://linieros.com/radio",
+    "tags": [
+      "Streaming audio",
+      "Now playing metadata"
+    ]
+  },
+  {
+    "name": "Linieros TV",
+    "kind": "Live TV streaming",
+    "featured": true,
+    "description": "Web home for Linieros TV's live channel, so viewers can watch the broadcast from any browser.",
+    "url": "https://tv.linieros.com",
+    "tags": [
+      "Live video",
+      "Responsive"
+    ]
+  },
+  {
+    "name": "Jornada Noticiosa",
+    "kind": "News site",
+    "featured": true,
+    "description": "Puerto Rico breaking-news site with stories, videos, photo galleries, podcasts, alerts and subscriber login.",
+    "url": "https://jornadanoticiosa.com",
+    "tags": [
+      "News publishing",
+      "Subscriptions",
+      "Media"
+    ]
+  },
+  {
+    "name": "GoDajabón",
+    "kind": "Tourism & classifieds portal",
+    "featured": true,
+    "description": "Tourism guide for Dajabón province: destinations, history, events calendar and activities, plus free classified ads, membership plans and an English version.",
+    "url": "https://godajabon.com",
+    "tags": [
+      "Bilingual",
+      "Classifieds",
+      "Events"
+    ]
+  },
+  {
+    "name": "Brooklyn Tech Support",
+    "kind": "Corporate website and social campaign",
+    "url": "https://www.brooklynsupport.com"
+  },
+  {
+    "name": "Caribbean Logistic",
+    "kind": "Corporate website",
+    "url": "https://www.clsrd.com"
+  },
+  {
+    "name": "Durable Hosting",
+    "kind": "Web hosting provider website",
+    "url": "https://www.durablehosting.net"
+  },
+  {
+    "name": "At A Glance",
+    "kind": "Open-source one-page journalism template",
+    "url": "https://github.com/kraiosis/At-A-Glance-Journalism-One-Page-Website"
+  }
+]

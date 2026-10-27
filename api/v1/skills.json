@@ -1,0 +1,74 @@
+[
+  {
+    "group": "Programming & scripting",
+    "items": [
+      "Python",
+      "PowerShell",
+      "PHP",
+      "JavaScript",
+      "SQL",
+      "Java",
+      "C#",
+      "C",
+      "C++",
+      "VB.NET"
+    ]
+  },
+  {
+    "group": "Databases",
+    "items": [
+      "Microsoft SQL Server",
+      "Oracle",
+      "MariaDB",
+      "MongoDB"
+    ]
+  },
+  {
+    "group": "Systems & infrastructure",
+    "items": [
+      "Windows Server",
+      "Ubuntu Linux Server",
+      "VMware",
+      "Hyper-V",
+      "Networking",
+      "Troubleshooting"
+    ]
+  },
+  {
+    "group": "Web & application",
+    "items": [
+      "Node.js",
+      "REST APIs",
+      "Nginx",
+      "Apache",
+      "IIS",
+      "Docker",
+      "Kubernetes",
+      "Web & mobile apps"
+    ]
+  },
+  {
+    "group": "Tools & platforms",
+    "items": [
+      "Git",
+      "SQL Server Management Studio",
+      "Toad for Oracle",
+      "Salesforce",
+      "SAP",
+      "CMS / CRM",
+      "Microsoft Office"
+    ]
+  },
+  {
+    "group": "UX/UI & design",
+    "items": [
+      "Figma",
+      "Adobe XD",
+      "Adobe Creative Suite",
+      "Photoshop",
+      "Illustrator",
+      "GIMP",
+      "Inkscape"
+    ]
+  }
+]

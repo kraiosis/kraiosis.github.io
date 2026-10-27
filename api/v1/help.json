@@ -1,0 +1,121 @@
+{
+  "intro": "This portfolio is also an API. You can browse it as an interactive menu in PowerShell, or pull any section as JSON and work with it like any other data. Nothing to install, no key, read-only.",
+  "steps": [
+    {
+      "title": "Open PowerShell",
+      "text": "On Windows, press Start and type PowerShell. On macOS or Linux, install PowerShell 7 and run pwsh. Windows PowerShell 5.1 works too.",
+      "command": ""
+    },
+    {
+      "title": "Start the console app",
+      "text": "Paste this line and press Enter. It downloads cli.ps1 and runs it in your session. You'll see a numbered menu.",
+      "command": "irm fedeguzman.com/cli.ps1 | iex"
+    },
+    {
+      "title": "Pick a section",
+      "text": "Type a number (1-9) or a name such as skills, then Enter. Type g for this guide, m for the menu, w to open the website, q to quit.",
+      "command": "2",
+      "prompt": "fede >"
+    },
+    {
+      "title": "Keep using it after you quit",
+      "text": "The app leaves a fede command in your session. Ask for one section at a time.",
+      "command": "fede experience"
+    },
+    {
+      "title": "Get objects instead of text",
+      "text": "Add -Raw to get PowerShell objects you can pipe into Format-Table, Where-Object, Export-Csv and so on.",
+      "command": "fede projects -Raw | Format-Table name, language"
+    },
+    {
+      "title": "Skip the app and call the API",
+      "text": "Every section is a JSON file. Invoke-RestMethod (irm) turns it into objects directly, from any script or shell.",
+      "command": "irm https://fedeguzman.com/api/v1/skills.json"
+    }
+  ],
+  "commands": [
+    {
+      "command": "fede",
+      "does": "Open the interactive menu"
+    },
+    {
+      "command": "fede <section>",
+      "does": "Print one section: about, experience, skills, capabilities, projects, education, goals, contact, api, guide"
+    },
+    {
+      "command": "fede all",
+      "does": "Print every section"
+    },
+    {
+      "command": "fede <section> -Raw",
+      "does": "Return the section as objects for the pipeline"
+    },
+    {
+      "command": "fede -List",
+      "does": "List section names and menu keys"
+    },
+    {
+      "command": "fede -Refresh",
+      "does": "Download the latest data again"
+    },
+    {
+      "command": "Get-Help fede -Examples",
+      "does": "Built-in PowerShell help with examples"
+    }
+  ],
+  "examples": [
+    {
+      "title": "Work history as a table",
+      "shell": "PowerShell",
+      "command": "irm https://fedeguzman.com/api/v1/experience.json | Format-Table role, company, period"
+    },
+    {
+      "title": "Only the Python projects",
+      "shell": "PowerShell",
+      "command": "irm https://fedeguzman.com/api/v1/projects.json | Where-Object language -eq Python"
+    },
+    {
+      "title": "Every skill, sorted",
+      "shell": "PowerShell",
+      "command": "(irm https://fedeguzman.com/api/v1/skills.json).items | Sort-Object"
+    },
+    {
+      "title": "Save sites and apps to a CSV",
+      "shell": "PowerShell",
+      "command": "irm https://fedeguzman.com/api/v1/clientWork.json | Select-Object name, kind, url | Export-Csv sites.csv -NoTypeInformation"
+    },
+    {
+      "title": "List all endpoints",
+      "shell": "PowerShell",
+      "command": "(irm https://fedeguzman.com/api/v1/index.json).endpoints | Format-Table name, description"
+    },
+    {
+      "title": "From bash with curl and jq",
+      "shell": "bash",
+      "command": "curl -s https://fedeguzman.com/api/v1/projects.json | jq -r '.[].name'"
+    }
+  ],
+  "browser": "No terminal? Flip the Web/Console switch at the top of fedeguzman.com, or press the ` key. The same commands work there, and help lists them.",
+  "troubleshooting": [
+    {
+      "problem": "Running scripts is disabled / iex is blocked",
+      "fix": "Your organization's policy blocks running downloaded code. Use the JSON endpoints instead; they only return data. Or read cli.ps1 first at fedeguzman.com/cli.ps1."
+    },
+    {
+      "problem": "Accented letters look wrong",
+      "fix": "Use the console app (it decodes UTF-8 itself), or in Windows PowerShell 5.1 run [Console]::OutputEncoding = [Text.Encoding]::UTF8 first."
+    },
+    {
+      "problem": "Could not establish trust relationship / TLS error",
+      "fix": "Older Windows PowerShell defaults to old TLS. Run [Net.ServicePointManager]::SecurityProtocol = 'Tls12' and try again."
+    },
+    {
+      "problem": "fede is not recognized",
+      "fix": "The command lives only in the window where you ran the app. Run irm fedeguzman.com/cli.ps1 | iex again in the new window."
+    },
+    {
+      "problem": "Boxes or odd characters in borders",
+      "fix": "Use Windows Terminal or a font with box-drawing characters, such as Cascadia Mono or Consolas."
+    }
+  ]
+}
